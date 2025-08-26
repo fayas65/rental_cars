@@ -1,0 +1,131 @@
+ body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: #fff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+    }
+    header .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .sec {
+      background: url('./car0.webp') no-repeat center/cover;
+      color: white;
+      height: 350px;
+      
+      text-align: center;
+      position: relative;
+    }
+
+    .features {
+      display: flex;
+      justify-content: space-around;
+      margin: -40px auto 40px;
+      max-width: 1000px;
+      flex-wrap: wrap;
+    }
+    .feature-box {
+      flex: 1;
+      margin: 10px;
+      padding: 20px;
+      color: white;
+      text-align: center;
+      border-radius: 8px;
+      z-index: 2;
+    }
+
+    .feature1 { background: #3d6cb9; }
+    .feature2 { background: #4d7358; }
+    .feature3 { background: #9c3d3d; }
+
+    .benefits {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin: 30px auto;
+      flex-wrap: wrap;
+    }
+    .benefits div {
+      text-align: center;
+      font-size: 16px;
+    }
+    .benefits img {
+      display: block;
+      font-size: 28px;
+      margin-bottom: 8px;
+      padding-left: 30px;
+    }
+    .cta {
+      background: #3d6cb9;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .cta button {
+      background: white;
+      color: #3d6cb9;
+      border: none;
+      padding: 12px 25px;
+      margin-top: 15px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .cars {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .cars h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .car {
+      display: flex;
+      background: #fff;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      align-items: center;
+    }
+    .car img {
+      width: 180px;
+      border-radius: 8px;
+      margin-right: 20px;
+    }
+    .car-details {
+      flex: 1;
+    }
+    .car-details h3 {
+      margin: 0 0 10px;
+    }
+    .car-details p {
+      font-size: 14px;
+      margin: 5px 0;
+    }
+    .car-details button {
+      background: #3d6cb9;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      margin-top: 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    @media(max-width:768px){
+      .features { flex-direction: column; }
+      .car { flex-direction: column; text-align: center; }
+      .car img { margin: 0 0 15px; }
+    }
